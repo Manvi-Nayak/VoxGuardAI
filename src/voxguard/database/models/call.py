@@ -30,7 +30,7 @@ class Call(Base):
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True),
         nullable=False,
-        default=datetime.now(UTC),
+        default=lambda: datetime.now(UTC),
     )
 
     transcript_turns: Mapped[list["TranscriptTurn"]] = relationship(

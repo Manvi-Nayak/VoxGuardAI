@@ -1,4 +1,6 @@
 import os
+from voxguard.database import Base
+from voxguard.database import models  # noqa: F401
 
 from alembic import context
 from sqlalchemy import engine_from_config, pool

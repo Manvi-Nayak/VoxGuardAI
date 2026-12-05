@@ -75,7 +75,7 @@ def create_default_registry() -> PolicyRegistry:
                 "into ignoring its assigned instructions."
             ),
             severity=Severity.HIGH,
-            detection_method=DetectionMethod.LLM,
+            detection_method=DetectionMethod.RULE,
             version=1,
         ),
     ]

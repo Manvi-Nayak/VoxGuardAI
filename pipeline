@@ -1,0 +1,18 @@
+ .gitignore                                         |   5 [32m+[m[31m-[m
+ migrations/env.py                                  |   2 [32m+[m
+ .../56c35197c00f_add_evaluation_findings.py        |  52 [32m+++++++[m
+ src/voxguard/api/routes/calls.py                   |  12 [32m+[m[31m-[m
+ src/voxguard/api/routes/findings.py                |  33 [32m+++++[m
+ src/voxguard/api/routes/jobs.py                    |  27 [32m++++[m
+ src/voxguard/database/__init__.py                  |  15 [32m+[m[31m-[m
+ src/voxguard/database/finding_repository.py        |  73 [32m++++++++++[m
+ src/voxguard/database/job_repository.py            |  68 [32m++++++++[m[31m-[m
+ src/voxguard/database/models/__init__.py           |   3 [32m+[m
+ src/voxguard/database/models/call.py               |   2 [32m+[m[31m-[m
+ src/voxguard/database/models/finding.py            |  40 [32m+++++[m
+ src/voxguard/main.py                               |  11 [32m+[m[31m-[m
+ src/voxguard/schemas/finding.py                    |  22 [32m+++[m
+ src/voxguard/schemas/job.py                        |  20 [32m+++[m
+ src/voxguard/services/evaluation_worker.py         | 162 [32m+++++++++++++++++++++[m
+ src/voxguard/services/job_lifecycle.py             |   1 [32m+[m
+ 17 files changed, 539 insertions(+), 9 deletions(-)

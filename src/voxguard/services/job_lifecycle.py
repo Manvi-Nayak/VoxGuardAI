@@ -34,6 +34,7 @@ ALLOWED_TRANSITIONS = {
     },
     EvaluationJobStatus.RULE_EVALUATION: {
         EvaluationJobStatus.LLM_EVALUATION,
+        EvaluationJobStatus.AGGREGATION,
         EvaluationJobStatus.FAILED,
     },
     EvaluationJobStatus.LLM_EVALUATION: {
