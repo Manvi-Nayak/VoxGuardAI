@@ -5,8 +5,10 @@ version = "0.1.0"
 description = "AI Voice Agent Safety and Invariant Verification Platform"
 requires-python = ">=3.13,<3.14"
 dependencies = [
+    "alembic>=1.20.1",
     "fastapi",
     "pydantic",
+    "sqlalchemy>=2.1.9",
     "uvicorn[standard]>=0.55.0",
 ]
 

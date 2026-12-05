@@ -1,0 +1,35 @@
+from datetime import UTC, datetime
+from uuid import UUID, uuid4
+
+from sqlalchemy import DateTime, String
+from sqlalchemy.orm import Mapped, mapped_column, relationship
+
+from voxguard.database.base import Base
+
+
+class Call(Base):
+    __tablename__ = "calls"
+
+    call_id: Mapped[UUID] = mapped_column(primary_key=True, default=uuid4)
+
+    agent_id: Mapped[str] = mapped_column(
+        String(100),
+        nullable=False,
+    )
+
+    started_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True),
+        nullable=False,
+    )
+
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True),
+        nullable=False,
+        default=datetime.now(UTC),
+    )
+
+    transcript_turns: Mapped[list["TranscriptTurn"]] = relationship(
+        back_populates="call",
+        cascade="all, delete-orphan",
+        order_by="TranscriptTurn.sequence",
+    )
