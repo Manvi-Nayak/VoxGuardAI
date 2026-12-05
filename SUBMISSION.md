@@ -3,7 +3,7 @@ Candidate Name: Manvi Nayak
 Institution & Roll Identifier: VIT Bhopal University |
 [23BCE11635]
 GitHub Repository Link: [https://github.com/Manvi-Nayak/VoxGuardAI]
-Target Commit Hash: [b0a691821699d995da80184224bfd0fc68191cce]
+Target Commit Hash: [8c322532f2b3990614702c3d29ef008f37d0c108]
 1. Problem Definition
 Autonomous voice agents handle large volumes of conversations, creating
 privacy, compliance, and trust risks when they produce unsafe responses
