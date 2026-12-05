@@ -1,4 +1,5 @@
 from fastapi import FastAPI
+from voxguard.api.routes.calls import router as calls_router
 
 app = FastAPI(
     title="VoxGuard AI",
@@ -9,6 +10,11 @@ app = FastAPI(
         "metrics": False,
         "logs": False,
     },
+)
+
+app.include_router(
+    calls_router,
+    prefix="/api/v1",
 )
 
 
