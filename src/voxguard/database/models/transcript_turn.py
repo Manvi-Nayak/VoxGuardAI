@@ -12,6 +12,10 @@ from sqlalchemy import (
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from voxguard.database.base import Base
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from voxguard.database.models.call import Call
 
 
 class TranscriptTurn(Base):

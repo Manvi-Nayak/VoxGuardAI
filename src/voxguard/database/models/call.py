@@ -5,6 +5,9 @@ from sqlalchemy import DateTime, String
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from voxguard.database.base import Base
+from typing import TYPE_CHECKING
+if TYPE_CHECKING:
+    from voxguard.database.models.transcript_turn import TranscriptTurn
 
 
 class Call(Base):
